@@ -228,10 +228,9 @@ progetto.*
 
 ## 9. Analisi SWOT di OVERLOAD
 
-  -----------------------------------------------------------------------
-                          Aspetti favorevoli      Aspetti sfavorevoli
-  ----------------------- ----------------------- -----------------------
-  **Fattori interni**     **Strengths:**          **Weaknesses:**
+| | Aspetti favorevoli | Aspetti sfavorevoli |
+| --- | --- | --- |
+| **Fattori interni** |  | **Punti di forza:**|   **Weaknesses:** |
                           integrazione tra        necessità di sviluppare
                           allenamento e           un database alimentare
                           nutrizione, gestione    e di esercizi, quantità
@@ -240,7 +239,7 @@ progetto.*
                           progressi e interfaccia necessità di mantenere
                           dedicata al fitness.    aggiornati i dati.
 
-  **Fattori esterni**     **Opportunities:**      **Threats:** presenza
+  | **Fattori esterni** | **Opportunità:**   |    **Threats:** presenza |
                           crescente diffusione    di competitor
                           della palestra,         affermati, applicazioni
                           interesse per il        gratuite già conosciute
