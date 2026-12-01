@@ -228,25 +228,35 @@ progetto.*
 
 ## 9. Analisi SWOT di OVERLOAD
 
-| | Aspetti favorevoli | Aspetti sfavorevoli |
-| --- | --- | --- |
-| **Fattori interni** |  | **Punti di forza:**|   **Weaknesses:** |
-                          integrazione tra        necessità di sviluppare
-                          allenamento e           un database alimentare
-                          nutrizione, gestione    e di esercizi, quantità
-                          centralizzata dei dati, di funzionalità da
-                          monitoraggio dei        implementare e
-                          progressi e interfaccia necessità di mantenere
-                          dedicata al fitness.    aggiornati i dati.
+L'analisi SWOT permette di individuare i punti di forza e di debolezza del progetto, insieme alle opportunità e alle possibili minacce.
 
-  | **Fattori esterni** | **Opportunità:**   |    **Threats:** presenza |
-                          crescente diffusione    di competitor
-                          della palestra,         affermati, applicazioni
-                          interesse per il        gratuite già conosciute
-                          bodybuilding e          e difficoltà nel
-                          possibilità di          convincere gli utenti a
-                          raggiungere utenti con  cambiare piattaforma.
-                          obiettivi differenti.   
+### Strengths – Punti di forza
+- Integrazione tra allenamento e nutrizione in un'unica piattaforma.
+- Gestione centralizzata dei dati personali.
+- Possibilità di monitorare allenamenti, progressi e record personali.
+- Interfaccia dedicata al mondo del fitness.
+
+### Weaknesses – Punti di debolezza
+- Necessità di creare un database di alimenti e di esercizi.
+- Realizzazione di numerose funzionalità, che richiede tempo.
+- Necessità di mantenere aggiornati i dati.
+- Inserimento manuale delle informazioni da parte degli utenti.
+
+### Opportunities – Opportunità
+- Crescente interesse verso palestra, fitness e bodybuilding.
+- Possibilità di raggiungere utenti con obiettivi differenti.
+- Possibilità di aggiungere nuove funzionalità in futuro.
+- Interesse sempre maggiore verso il monitoraggio dei progressi fisici e dell'alimentazione.
+
+### Threats – Minacce
+- Presenza di competitor già affermati.
+- Disponibilità di applicazioni gratuite con funzioni simili.
+- Difficoltà nel convincere gli utenti a cambiare piattaforma.
+- Necessità di aggiornare costantemente l'applicazione per rimanere competitivi.
+
+### Considerazioni finali
+
+Il principale punto di forza di OVERLOAD è l'unione tra allenamento e nutrizione. Per distinguersi dalle altre applicazioni, il progetto dovrà puntare sulla semplicità, sulla facilità di utilizzo e sulla possibilità di gestire il proprio percorso fitness da un'unica piattaforma.
   -----------------------------------------------------------------------
 
 ## 10. Identità del brand
